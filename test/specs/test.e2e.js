@@ -6,9 +6,7 @@ describe('Login validation', () => {
         await LoginPage.open()
         await LoginPage.login('invalid_user', 'invalid_password')
 
-        await expect($('//h3[@data-test="error"]')).toHaveText(
-            expect.stringContaining('Epic sadface')
-        )
+        await expect($('//h3[@data-test="error"]')).toHaveText("Epic sadface", {containing: true})
     })
 })
 

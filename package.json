@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "wdio run ./configs/wdio.conf.js"
+    "test": "node ./node_modules/@wdio/cli/bin/wdio.js run ./configs/wdio.conf.js"
   },
   "keywords": [],
   "author": "",
